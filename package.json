@@ -1,0 +1,54 @@
+{
+  "name": "openrcc",
+  "version": "1.0.0",
+  "description": "Open-Source 3D Finite Element Space-Frame Analysis, Dynamic Seismic RSA, and Reinforced Concrete Design Suite (IS 456, IS 1893, IS 13920, IS 875)",
+  "author": "Zion (@zion-struct)",
+  "license": "MIT",
+  "homepage": "https://github.com/zion-struct/OpenRCC#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zion-struct/OpenRCC.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zion-struct/OpenRCC/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "structural-engineering",
+    "finite-element-analysis",
+    "fem",
+    "space-frame",
+    "reinforced-concrete",
+    "civil-engineering",
+    "cad",
+    "dxf",
+    "seismic-analysis",
+    "structural-optimization",
+    "is-456",
+    "is-1893",
+    "is-13920"
+  ],
+  "scripts": {
+    "dev": "vite --port 5175",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 5175",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

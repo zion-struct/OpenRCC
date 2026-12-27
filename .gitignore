@@ -1,0 +1,20 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+coverage/
+
+# Desktop Host Build Artifacts
+launcher/bin/
+launcher/obj/
+*.exe
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+# Editor & OS Metadata
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

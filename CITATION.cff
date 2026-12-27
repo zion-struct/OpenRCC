@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "OpenRCC: Open-Source 3D Space-Frame FEM & Reinforced Concrete Design Suite"
+message: "If you use OpenRCC in academic teaching, structural engineering research, or open-source software, please cite it as below."
+type: software
+authors:
+  - name: "Zion"
+    alias: "zion-struct"
+repository-code: "https://github.com/zion-struct/OpenRCC"
+url: "https://github.com/zion-struct/OpenRCC"
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
+keywords:
+  - structural-engineering
+  - finite-element-analysis
+  - reinforced-concrete
+  - seismic-analysis
+  - structural-optimization
+  - cad

@@ -1,0 +1,36 @@
+name: OpenRCC CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-and-build:
+    name: Typecheck, Mechanics Verification & Production Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run TypeScript strict typecheck
+        run: npm run typecheck
+
+      - name: Run Classical Mechanics & IS-Code Verification Suite
+        run: npm test
+
+      - name: Build production web bundle
+        run: npm run build
